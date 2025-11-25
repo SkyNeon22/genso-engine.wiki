@@ -1,6 +1,6 @@
 # SETUP
 Required:
-- Python 3.12.0 or higher up
+- Python 3.12.0 or higher
 
 Download the code of the engine and extract it into the project folder files.
 Open cmd and run:
