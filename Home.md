@@ -1,4 +1,4 @@
-Welcome to the touhou-engine wiki!
+Welcome to the Genso Engine wiki!
 
 Usefull links:
 1. Starting with the engine
