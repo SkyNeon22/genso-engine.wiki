@@ -6,5 +6,6 @@ Download the code of the engine and extract it into the project folder files.
 Open cmd and run:
 - If using standalone python install: python -m pip install -r requirements.txt
 - If using Python Install Manager:  py -3.12.0(or your python version of choice) -m pip install -r requirements.txt
+// Note: this engine is only tested with python 3.12.0
 
 When modules install without errors the engine is ready to use!
