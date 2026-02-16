@@ -28,7 +28,6 @@ When modules install without errors the engine is ready to use!
 <br>
 
 
-
     from core import *
     from core.game_skele import *
 
