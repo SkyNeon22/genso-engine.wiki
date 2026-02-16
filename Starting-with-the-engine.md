@@ -11,4 +11,5 @@ Open cmd and run:
 When modules install without errors the engine is ready to use!
 # CREATING A PROJECT
 1. Create a folder
-2. Copy 
+2. Extract the engine files
+<img width="1120" height="612" alt="Знімок екрана 2026-02-16 164752" src="https://github.com/user-attachments/assets/3a2dac14-3cf8-4db3-a3fa-c80213f34dcd" />
