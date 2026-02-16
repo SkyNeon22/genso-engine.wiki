@@ -26,7 +26,7 @@ When modules install without errors the engine is ready to use!
 <br>
 3. The game setup file
 <br>
-`
+
 
 
     from core import *
@@ -42,4 +42,3 @@ When modules install without errors the engine is ready to use!
         game = Game()
         game.run()
 
-`
