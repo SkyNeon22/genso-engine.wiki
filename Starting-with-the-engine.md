@@ -15,3 +15,5 @@ When modules install without errors the engine is ready to use!
 <img width="1120" height="612" alt="Знімок екрана 2026-02-16 164752" src="https://github.com/user-attachments/assets/3a2dac14-3cf8-4db3-a3fa-c80213f34dcd" />
 3. Delete LICENSE and README (they are useless)
 <img width="947" height="418" alt="Знімок екрана 2026-02-16 164915" src="https://github.com/user-attachments/assets/01eb166e-1608-4cbc-9131-6ec42e5ccdb0" />
+4. Done!
+# CREATING A GAME
