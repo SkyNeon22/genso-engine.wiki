@@ -26,19 +26,19 @@ When modules install without errors the engine is ready to use!
 3. The game setup
 <br>
 `
-
- from core import *
- from core.game_skele import *
-
-
- class Game(AdvancedGameClass):
-
-     def __init__(self, window_caption="Game Caption", win_size=...):
-         super().__init__(window_caption, win_size)
+<br>
+from core import *
+from core.game_skele import *
 
 
- if __name__ == "__main__":
-     game = Game()
-     game.run()
+class Game(AdvancedGameClass):
 
+    def __init__(self, window_caption="Game Caption", win_size=...):
+        super().__init__(window_caption, win_size)
+
+
+if __name__ == "__main__":
+    game = Game()
+    game.run()
+<br>
 `
