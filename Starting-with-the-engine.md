@@ -18,3 +18,5 @@ When modules install without errors the engine is ready to use!
 4. Done!
 
 # CREATING A GAME
+1. Open The Project in your IDE (Mine is VSCode)
+<img width="1920" height="1041" alt="Знімок екрана 2026-02-16 165146" src="https://github.com/user-attachments/assets/ecae681f-1228-4e84-b9a6-0cc224d0eda6" />
