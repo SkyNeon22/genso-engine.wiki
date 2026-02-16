@@ -30,6 +30,7 @@ from core.game_skele import *
 
 
 class Game(AdvancedGameClass):
+
     def __init__(self, window_caption="Game Caption", win_size=...):
         super().__init__(window_caption, win_size)
 
