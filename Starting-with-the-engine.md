@@ -23,7 +23,8 @@ When modules install without errors the engine is ready to use!
 2. Create a file where is the main code would be
 <br>
 <img width="462" height="308" alt="Знімок екрана 2026-02-16 165305" src="https://github.com/user-attachments/assets/61d8d4c2-56d0-4087-b50d-69aca0e12432" />
-3. The game setup
+<br>
+3. The game setup file
 <br>
 `
 
