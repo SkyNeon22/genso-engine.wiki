@@ -25,7 +25,8 @@ When modules install without errors the engine is ready to use!
 <img width="462" height="308" alt="Знімок екрана 2026-02-16 165305" src="https://github.com/user-attachments/assets/61d8d4c2-56d0-4087-b50d-69aca0e12432" />
 3. The game setup
 <br>
-`from core import *
+`
+from core import *
 from core.game_skele import *
 
 
@@ -37,4 +38,5 @@ class Game(AdvancedGameClass):
 
 if __name__ == "__main__":
     game = Game()
-    game.run()`
+    game.run()
+`
