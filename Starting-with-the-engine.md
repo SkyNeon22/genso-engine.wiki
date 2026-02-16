@@ -23,3 +23,16 @@ When modules install without errors the engine is ready to use!
 2. Create a file where is the main code would be
 <br>
 <img width="462" height="308" alt="Знімок екрана 2026-02-16 165305" src="https://github.com/user-attachments/assets/61d8d4c2-56d0-4087-b50d-69aca0e12432" />
+3. The game setup
+`from core import *
+from core.game_skele import *
+
+
+class Game(AdvancedGameClass):
+    def __init__(self, window_caption="Game Caption", win_size=...):
+        super().__init__(window_caption, win_size)
+
+
+if __name__ == "__main__":
+    game = Game()
+    game.run()`
