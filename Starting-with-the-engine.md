@@ -27,7 +27,9 @@ When modules install without errors the engine is ready to use!
 <br>
 `
 
+
 from core import *
+
 
 from core.game_skele import *
 
@@ -39,6 +41,7 @@ class Game(AdvancedGameClass):
 
 
 if __name__ == "__main__":
+
     game = Game()
 
     game.run()
