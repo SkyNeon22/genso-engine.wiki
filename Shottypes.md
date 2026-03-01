@@ -12,14 +12,23 @@ By changing it's variables and functions you can make any shottype.
 - self.max_bombs - (default: 8) Max Bomb Count
 - self.yinyang - (default: YingYang class) Option class if not using legacy shottype
 
-
 - self.yin_offset_p_1 - (default:[-1 , -50]) Option position when unfocused if not legacy shottype
 - self.yin_offset_p_2 = (default:[20, -30, -20, -30]) Options positions when unfocused if not legacy shottype
 - self.yin_offset_p_3 = (default:[28, -30, -35, -30, -2, 30])  Options positions when unfocused if not legacy shottype
 - self.yin_offset_p_4 = (default:[28, -30, -35, -30, 28, 30, -35, 30])  Options positions when unfocused if not legacy shottype
 
-
 - self.focus_yin_offset_p_1 - (default:[-1 , -30]) Option position when focused if not legacy shottype
 - self.focus_yin_offset_p_2 - (default:[20, -30, -20, -30]) Options positions when focused if not legacy shottype
 - self.focus_yin_offset_p_3 - (default:[28, -30, -35, -30, -2, 30]) Options positions when focused if not legacy shottype
 - self.focus_yin_offset_p_4 - (default:[28, -30, -35, -30, 28, 30, -35, 30]) Options positions when focused if not legacy shottype
+
+- self.deathbomb - (default:8) Deathbomb time frame(in ticks(60 ticks - 1 second))
+- self.legacy_shots - (default:false) Shottype uses 128 power or 4.0 power systems
+- self.shot_type - (default:Projectile) Basic shot class
+- self.secondary - (default:Projectile) If legacy, secondary shot
+- self.shot_cooldown - (default:0.04) Basic shot cooldown(in ticks different format(to be fixed in 0.1.6)
+- self.homing_shot_cooldown - (default:0.9) Option or secondary shot cooldown(in ticks different format(to be fixed in 0.1.6)
+- self.right - (default:"assets/img/sprites/characters/Reimu/ReimuRight.png") Right Movement Sprite
+- self.left - (default:flip(self.right, 1, 0)) Left Movement Sprite
+- self.other - (default:"assets/img/sprites/characters/Reimu/Reimu.png") Idle, Top, Bottom Movement Sprite
+
