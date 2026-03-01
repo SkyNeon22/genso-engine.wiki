@@ -32,3 +32,7 @@ By changing it's variables and functions you can make any shottype.
 - self.left - (default:flip(self.right, 1, 0)) Left Movement Sprite
 - self.other - (default:"assets/img/sprites/characters/Reimu/Reimu.png") Idle, Top, Bottom Movement Sprite
 
+- self.center - Sprite's Center
+- self.hitboxradius - (default:3)
+- self.grazeradius - (default:40)
+
