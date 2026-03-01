@@ -1,4 +1,5 @@
 By default, the engine comes with a basic Player class.
+<br>
 By changing it's variables and functions you can make any shottype.
 # Variables
 - self.unfocus_speed - (default: 2.73) Speed that player would move when unfocused.
@@ -9,3 +10,4 @@ By changing it's variables and functions you can make any shottype.
 - self.max_lives - (default: 8) Max Life Count
 - self.bombs - (default: 3) Bombs, that player would have at the start
 - self.max_bombs - (default: 8) Max Bomb Count
+- self.yinyang - (default: YingYang class) Option class when using normal(not legacy) shottypes
