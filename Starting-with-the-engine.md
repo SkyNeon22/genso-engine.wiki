@@ -42,3 +42,4 @@ When modules install without errors the engine is ready to use!
         game.run()
 
 4.You also have a devtest.py in your project folder, save it for later
+5.Now you can proceed to other tutorials and pages!
