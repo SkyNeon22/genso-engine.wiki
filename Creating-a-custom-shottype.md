@@ -14,7 +14,7 @@ Let's start with changing the speed of the player by changing unfocus_speed and 
      self.unfocus_speed = 3.85
      self.focus_speed = 1.82
 
-Now let's go check in game(I'm making a game with this engine, so it's little different than normal setup)
+Now let's go check in game(I'm making a game with this engine, it's already has some progress)
 
 
 https://github.com/user-attachments/assets/1caa2784-f481-4ba6-80ce-85f8e27a978c
