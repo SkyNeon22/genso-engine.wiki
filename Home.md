@@ -5,4 +5,6 @@ Useful links:
 [[https://github.com/SkyNeon22/genso-engine/wiki/Starting-with-the-engine]]
 2. Creating a Shottype<br>
 2.1. About the Player class
+[[https://github.com/SkyNeon22/genso-engine/wiki/Shottypes]]<br>
+2.2. 
 [[https://github.com/SkyNeon22/genso-engine/wiki/Shottypes]]
