@@ -33,6 +33,7 @@ By changing it's variables and functions you can make any shottype.
 - self.other - (default:"assets/img/sprites/characters/Reimu/Reimu.png") Idle, Top, Bottom Movement Sprite
 
 - self.center - Sprite's Center
+- self.pos - Top left of the Player
 - self.hitboxradius - (default:3)
 - self.grazeradius - (default:40)
 
