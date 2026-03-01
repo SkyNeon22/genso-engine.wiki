@@ -10,4 +10,16 @@ By changing it's variables and functions you can make any shottype.
 - self.max_lives - (default: 8) Max Life Count
 - self.bombs - (default: 3) Bombs, that player would have at the start
 - self.max_bombs - (default: 8) Max Bomb Count
-- self.yinyang - (default: YingYang class) Option class when using normal(not legacy) shottypes
+- self.yinyang - (default: YingYang class) Option class if not using legacy shottype
+
+
+- self.yin_offset_p_1 - (default:[-1 , -50]) Option position when unfocused if not legacy shottype
+- self.yin_offset_p_2 = (default:[20, -30, -20, -30]) Options positions when unfocused if not legacy shottype
+- self.yin_offset_p_3 = (default:[28, -30, -35, -30, -2, 30])  Options positions when unfocused if not legacy shottype
+- self.yin_offset_p_4 = (default:[28, -30, -35, -30, 28, 30, -35, 30])  Options positions when unfocused if not legacy shottype
+
+
+- self.focus_yin_offset_p_1 - (default:[-1 , -30]) Option position when focused if not legacy shottype
+- self.focus_yin_offset_p_2 - (default:[20, -30, -20, -30]) Options positions when focused if not legacy shottype
+- self.focus_yin_offset_p_3 - (default:[28, -30, -35, -30, -2, 30]) Options positions when focused if not legacy shottype
+- self.focus_yin_offset_p_4 - (default:[28, -30, -35, -30, 28, 30, -35, 30]) Options positions when focused if not legacy shottype
