@@ -80,3 +80,8 @@ we overwrite the movement method in Aya class:
                 self.bomb()
                 self.bomb_used = True
                 self.bomb_cooldown = 2.0
+
+Result:
+
+https://github.com/user-attachments/assets/ea924110-61f6-4921-8c5b-3de9fd630aa9
+
