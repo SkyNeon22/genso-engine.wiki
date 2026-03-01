@@ -24,7 +24,7 @@ When modules install without errors the engine is ready to use!
 <br>
 <img width="462" height="308" alt="Знімок екрана 2026-02-16 165305" src="https://github.com/user-attachments/assets/61d8d4c2-56d0-4087-b50d-69aca0e12432" />
 <br>
-3. The game setup file
+3. The game setup file should be like this
 <br>
 
 
@@ -41,3 +41,5 @@ When modules install without errors the engine is ready to use!
         game = Game()
         game.run()
 
+
+4.You also have a devtest.py in your project folder, save it for later
