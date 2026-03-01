@@ -36,4 +36,10 @@ By changing it's variables and functions you can make any shottype.
 - self.pos - Top left of the Player
 - self.hitboxradius - (default:3)
 - self.grazeradius - (default:40)
-
+# Functions
+- movement() - Movement and Shooting
+- bomb() - On Bomb input (pg.K_x)
+- draw() - Drawing the player sprite
+- if_hit() - When deathbomb failed (literal on_death() type function)
+- check_collider() - Overwrite only in specific cases
+- update() - Stuff that happens every tick(can overwrite but be careful, copy entire function then edit(to be changed in 0.1.6))
