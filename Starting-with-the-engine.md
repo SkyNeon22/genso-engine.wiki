@@ -35,6 +35,8 @@ When modules install without errors the engine is ready to use!
     class Game(AdvancedGameClass):
         def __init__(self, window_caption="Game Caption", win_size=...):
             super().__init__(window_caption, win_size)
+            self.scene_manager.add_scene("test", Scene(self, self.scene_manager)) # fixing an error (to be fixed in 0.1.6)
+            self.scene_manager.change_scene("test") # fixing an error (to be fixed in 0.1.6)
 
 
     if __name__ == "__main__":
