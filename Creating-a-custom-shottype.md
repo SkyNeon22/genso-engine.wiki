@@ -21,7 +21,24 @@ https://github.com/user-attachments/assets/1caa2784-f481-4ba6-80ce-85f8e27a978c
 
 The movement work's like intented!
 Now lets make Aya shoot a projectile in a cross pattern!
-for that we overwrite the movement method:
+First we need to make a custom player projectile:
+
+class AyaShot(Projectile):
+    def __init__(self, game, pos=[0, 0], team="pl", speed=10, angle=0, size=[30, 16], htradius=6): # setting the team to "pl" to not get hit by our projectile
+        super().__init__(game, pos, team, speed, (0, 0, 0), angle, size, htradius, [0, 0])
+        self.img = pg.image.load("assets/img/sprites/characters/Aya/AyaShot.png") # loading a shot sprite
+        self.damage = 2 # setting damage to 2
+    
+    def draw(self):
+        self.game.fight_area.blit(pg.transform.rotate(self.img, -degrees(self.angle)), self.pos) # -degrees(self.angle) fixes sprite rotation
+
+now let's set the shot for our shottype in Aya class:
+
+`self.shot_type = AyaShot`
+
+to make Aya shoot in a cross pattern 
+
+we overwrite the movement method in Aya class:
 
        def movement(self):
            keys = pg.key.get_pressed()
