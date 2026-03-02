@@ -23,14 +23,18 @@ The movement work's like intented!
 Now lets make Aya shoot a projectile in a cross pattern!
 First we need to make a custom player projectile:
 
-class AyaShot(Projectile):
-    def __init__(self, game, pos=[0, 0], team="pl", speed=10, angle=0, size=[30, 16], htradius=6): # setting the team to "pl" to not get hit by our projectile
-        super().__init__(game, pos, team, speed, (0, 0, 0), angle, size, htradius, [0, 0])
-        self.img = pg.image.load("assets/img/sprites/characters/Aya/AyaShot.png") # loading a shot sprite
-        self.damage = 2 # setting damage to 2
+
+
+    class AyaShot(Projectile):
+         def __init__(self, game, pos=[0, 0], team="pl", speed=10, angle=0, size=[30, 16], htradius=6): # setting the team to "pl" to not get hit by our projectile
+            super().__init__(game, pos, team, speed, (0, 0, 0), angle, size, htradius, [0, 0])
+            self.img = pg.image.load("assets/img/sprites/characters/Aya/AyaShot.png") # loading a shot sprite
+            self.damage = 2 # setting damage to 2 
+
+
     
-    def draw(self):
-        self.game.fight_area.blit(pg.transform.rotate(self.img, -degrees(self.angle)), self.pos) # -degrees(self.angle) fixes sprite rotation
+        def draw(self):
+            self.game.fight_area.blit(pg.transform.rotate(self.img, -degrees(self.angle)), self.pos) # -degrees(self.angle) fixes sprite rotation
 
 now let's set the shot for our shottype in Aya class:
 
